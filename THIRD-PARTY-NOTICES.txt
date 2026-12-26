@@ -1,0 +1,53 @@
+Ashlyra — Third-Party Open-Source Notices
+===========================================
+
+Ashlyra bundles and links against the following third-party components. Each
+component remains the property of its respective authors and is governed by its
+own license terms. The complete auto-generated Dart/Flutter license manifest is
+also shipped inside the application bundle under `flutter_assets/NOTICES.Z`.
+
+-------------------------------------------------------------------------------
+1. Flutter & Dart SDK
+   License : BSD-3-Clause
+   Source  : https://github.com/flutter/flutter
+
+2. libmpv (dynamically linked on Windows as libmpv-2.dll)
+   License : LGPL-2.1-or-later (some optional builds/components may include GPL/MIT/BSD parts)
+   Source  : https://github.com/mpv-player/mpv
+   Note    : On Windows, libmpv-2.dll is shipped as a separate dynamically linked
+             DLL alongside the executable and may be replaced with a compatible
+             build by the end user.
+
+3. media_kit / media_kit_libs_windows_audio
+   License : MIT
+   Source  : https://github.com/media-kit/media-kit
+
+4. SQLite (sqlite3.dll on Windows)
+   License : Public Domain
+   Source  : https://www.sqlite.org/
+
+5. Material Icons (MaterialIcons-Regular.otf)
+   License : Apache-2.0
+   Source  : https://github.com/google/material-design-icons
+
+6. Dart & Flutter Packages
+   - drift / drift_flutter       : MIT (https://github.com/simolus3/drift)
+   - flutter_riverpod            : MIT (https://github.com/rrousselGit/riverpod)
+   - just_audio                  : MIT (https://github.com/ryanheise/just_audio)
+   - audio_service               : MIT (https://github.com/ryanheise/audio_service)
+   - audio_session               : MIT (https://github.com/ryanheise/audio_session)
+   - just_audio_media_kit        : MIT (https://github.com/PiotrRogulski/just_audio_media_kit)
+   - dio                         : MIT (https://github.com/cfug/dio)
+   - youtube_explode_dart        : BSD-3-Clause (https://github.com/Hexer10/youtube_explode_dart)
+   - file_picker                 : MIT (https://github.com/miguelpruivo/flutter_file_picker)
+   - qr_flutter                  : BSD-3-Clause (https://github.com/theyakka/qr.flutter)
+   - mobile_scanner              : BSD-3-Clause (https://github.com/juliansteenbakker/mobile_scanner)
+   - shared_preferences          : BSD-3-Clause (https://github.com/flutter/packages)
+   - path_provider / path        : BSD-3-Clause (https://github.com/flutter/packages)
+   - intl                        : BSD-3-Clause (https://github.com/dart-lang/i18n)
+
+7. Microsoft Visual C++ Redistributable Runtime (Windows only)
+   Files   : vcruntime140.dll, vcruntime140_1.dll, msvcp140.dll
+   License : Microsoft Software License Terms — Visual C++ Redistributable
+             (redistributed unmodified from Visual Studio MSVC Redist).
+   Source  : https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist

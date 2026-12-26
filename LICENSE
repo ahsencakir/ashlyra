@@ -1,0 +1,40 @@
+Ashlyra — End-User License Agreement (All Rights Reserved)
+Copyright (c) 2026 xashruu. All Rights Reserved.
+Tüm Hakları Saklıdır.
+
+1. Permitted Use / İzin Verilen Kullanım
+You are granted a limited, non-exclusive, non-transferable, revocable license to
+download, install, and run unmodified official release binaries of Ashlyra
+published via GitHub Releases solely for personal, non-commercial use.
+
+Ashlyra'nın resmi GitHub Releases sayfasından yayınlanan değiştirilmemiş
+sürümlerini yalnızca kişisel ve ticari olmayan kullanım amacıyla indirip kurma
+ve çalıştırma hakkınız vardır.
+
+2. Restrictions / Kısıtlamalar
+This software is proprietary and closed-source. Except as expressly permitted by
+applicable law or the licenses of included third-party open-source components
+(see THIRD-PARTY-NOTICES.txt), you may NOT:
+  - Copy, redistribute, mirror, or resell the installer, portable archive, or APK
+    without prior written permission from the author;
+  - Modify, decompile, disassemble, or reverse engineer the application;
+  - Remove or alter any copyright, trademark, or third-party license notices.
+
+Bu yazılımın kaynak kodu açık değildir. Yalnızca yürürlükteki yasaların veya
+dahil edilen üçüncü taraf açık kaynak bileşenlerin lisanslarının
+(THIRD-PARTY-NOTICES.txt) açıkça izin verdiği durumlar dışında; kurulum
+dosyasını, taşınabilir arşivi veya APK'yı izinsiz kopyalayamaz, dağıtamaz,
+satamaz, değiştiremez veya tersine mühendisliğe tabi tutamazsınız.
+
+3. Third-Party Components / Üçüncü Taraf Bileşenler
+Third-party open-source libraries bundled with Ashlyra remain licensed under
+their respective licenses as listed in THIRD-PARTY-NOTICES.txt.
+
+4. Disclaimer of Warranty / Garanti Feragatnamesi
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS
+SOFTWARE.
+
+BU YAZILIM "OLDUĞU GİBİ" SUNULMAKTADIR; AÇIK VEYA ZIMNİ HİÇBİR GARANTİ VERİLMEZ.
