@@ -17,7 +17,8 @@ Windows ve Android için modern, kişisel ve çevrimdışı öncelikli çapraz p
 - **Hesap Girişsiz Spotify & YouTube Music İçe Aktarma:** Herkese açık Spotify liste/albüm linki, Exportify/Takeout CSV/ZIP, F12 kodu veya düz `Sanatçı - Şarkı` metniyle listeleri ve favorileri aktarma.
 - **Senkronize ve Çevirili Şarkı Sözleri:** Zaman damgalı satırlara dokunarak sarma, çevrimdışı önbellekli iki satırlı çeviri.
 - **Yerel Wi-Fi Eşleştirme & Otomatik Eşitleme:** 256-bit anahtarlı canlı kumanda (Ashlyra Connect), çift yönlü QR aktarım ve **Eşleştirilmiş Cihazlar (Auto-Sync)** (ağ taraması yapmadan tek seferlik eşleştirme).
-- **Uygulama İçi Otomatik Güncelleme:** GitHub Releases üzerinden yeni sürümleri kontrol eder; Windows ve Android'de tek tıkla günceller.
+- **Şarkı Tanıma (Dinlet & Bul / Çevrimdışı Sözden Bul):** AudD ile ses tanıma (~10 ücretsiz test/gün veya kendi anahtarın); Android mikrofon ve Windows'ta çevrimdışı `whisper.cpp` (Sistem Sesi / Mikrofon) ile ücretsiz ve sınırsız sözden bul.
+- **Uygulama İçi Hızlı Güncelleme:** GitHub Releases üzerinden yeni sürümleri kontrol eder; 4 paralel bağlantı ve hafif `arm64-v8a` APK seçimiyle Windows ve Android'de hızlıca günceller.
 - **Tasarım Stüdyosu & TR/EN Desteği:** Koyu/Açık tema, `Klip > Sistem > Özel` katı renk önceliği, özel HSV/HEX renk seçici ve günlük/haftalık/aylık dinleme özeti.
 
 ### İndir
@@ -29,7 +30,8 @@ En güncel sürüm için:
 | --- | --- | --- |
 | Windows (x64) | `Ashlyra-Setup.exe` | Önerilen modern kurulum sihirbazı (yönetici izni gerekmez, `%LOCALAPPDATA%\Programs\Ashlyra`) |
 | Windows (x64) | `Ashlyra-Portable-Windows-x64.zip` | Kurulumsuz taşınabilir sürüm |
-| Android | `Ashlyra-Android.apk` | İmzalı release APK (`com.xashruu.ashlyra`) |
+| Android (64-bit) | `Ashlyra-arm64-v8a.apk` | Önerilen hafif imzalı APK (~39 MB, güncel telefonlar için) |
+| Android (Universal) | `Ashlyra-Android.apk` | Evrensel imzalı release APK (`com.xashruu.ashlyra`) |
 
 ### Kurulum Notları
 
@@ -68,7 +70,8 @@ A modern, personal, offline-first cross-platform music player for Windows and An
 - **Account-Free Spotify & YouTube Music Import:** Import playlists and favorites via public Spotify playlist/album links, Exportify/Takeout CSV/ZIP, F12 console script, or plain `Artist - Track` text.
 - **Synced & Translated Lyrics:** Tap any timestamped line to seek, with offline-cached two-line translation.
 - **Local Wi-Fi Connect & Auto-Sync:** 256-bit key local live control (Ashlyra Connect), two-way QR transfer, and **Paired Devices Auto-Sync** (one-time pairing with zero local network scanning).
-- **In-App Auto-Updater:** Checks GitHub Releases and offers one-click in-app updates for both Windows and Android.
+- **Song Recognition (Listen & Find / Offline Find by Lyrics):** Identify songs via AudD (~10 free tests/day or your own key), or use 100% free & unlimited lyrics search with Android mic and offline local `whisper.cpp` on Windows (System Audio / Mic).
+- **Fast In-App Updater:** Checks GitHub Releases and updates quickly on Windows and Android with 4-stream parallel downloads and automatic lightweight `arm64-v8a` APK selection.
 - **Design Studio & TR/EN Support:** Light/Dark themes, strict `Cover > System > Custom` accent priority, HSV/HEX color picker, and daily/weekly/monthly listening summaries.
 
 ---
@@ -82,7 +85,8 @@ Get the latest release here:
 | --- | --- | --- |
 | Windows (x64) | `Ashlyra-Setup.exe` | Recommended installer (no admin required, `%LOCALAPPDATA%\Programs\Ashlyra`) |
 | Windows (x64) | `Ashlyra-Portable-Windows-x64.zip` | Portable build (no installation required) |
-| Android | `Ashlyra-Android.apk` | Signed release APK (`com.xashruu.ashlyra`) |
+| Android (64-bit) | `Ashlyra-arm64-v8a.apk` | Recommended lightweight signed APK (~39 MB, modern phones) |
+| Android (Universal) | `Ashlyra-Android.apk` | Universal signed release APK (`com.xashruu.ashlyra`) |
 
 ---
 
